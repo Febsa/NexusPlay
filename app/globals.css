@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    /* Tema warna dasar NexusPlay: Biru sangat gelap (hampir hitam) */
+    @apply bg-[#0B0F19] text-white font-['Outfit'];
+  }
+}
+
+/* KELAS KHUSUS UNTUK MENGHILANGKAN GARIS SCROLL */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
