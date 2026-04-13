@@ -20,7 +20,7 @@ export default function Login() {
   };
 
   return (
-    <div className="relative w-full h-screen flex items-center justify-center overflow-hidden">
+    <div className="relative w-full h-screen flex flex-col items-center justify-center overflow-hidden bg-[#070B14]">
       
       {/* Background Cinematic */}
       <img 
@@ -30,12 +30,12 @@ export default function Login() {
       />
       <div className="absolute inset-0 bg-gradient-to-br from-[#0B0F19]/95 via-[#0B0F19]/80 to-[#070B14]/95"></div>
 
-      {/* Login Card */}
+      {/* Login Card (Ditambahkan mb-12 & max-h-[80vh] agar memberi ruang bernapas untuk footer) */}
       <motion.div 
         initial={{ opacity: 0, scale: 0.95, y: 20 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
-        className="relative z-10 w-[92%] sm:w-[85%] max-w-5xl bg-[#121A2F]/70 backdrop-blur-2xl border border-white/10 rounded-3xl md:rounded-[2rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row my-6 max-h-[90vh] overflow-y-auto no-scrollbar"
+        className="relative z-10 w-[92%] sm:w-[85%] max-w-5xl bg-[#121A2F]/70 backdrop-blur-2xl border border-white/10 rounded-3xl md:rounded-[2rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row mb-16 sm:mb-20 max-h-[75vh] sm:max-h-[80vh] overflow-y-auto no-scrollbar"
       >
         {/* Left Side: Info & Branding */}
         <div className="w-full lg:w-1/2 p-8 sm:p-10 lg:p-14 flex flex-col justify-center bg-gradient-to-br from-[#06b6d4]/10 to-transparent lg:border-r border-white/5">
@@ -118,11 +118,14 @@ export default function Login() {
         </div>
       </motion.div>
 
-      {/* Footer Disclaimer */}
-      <div className="absolute bottom-4 w-full text-center px-4">
-        <p className="text-[9px] sm:text-[10px] text-slate-500 font-medium max-w-4xl mx-auto leading-relaxed">
-          Disclaimer: NexusPlay is a platform that aggregates content for demonstration purposes. All movies, shows, and related metadata are provided by third-party APIs and external websites. We do not host, upload, or own any video content displayed on this platform.
-        </p>
+      {/* Footer Disclaimer (Ditambahkan kotak kaca elegan dan z-index agar sangat menonjol) */}
+      <div className="absolute bottom-4 sm:bottom-6 w-full text-center px-4 z-20">
+        <div className="bg-[#070B14]/80 backdrop-blur-md border border-[#06b6d4]/30 inline-block px-4 py-2 sm:px-6 sm:py-2.5 rounded-2xl shadow-lg shadow-[#06b6d4]/10">
+          <p className="text-[9px] sm:text-[11px] text-slate-300 font-medium max-w-4xl mx-auto leading-relaxed">
+            <span className="text-[#06b6d4] font-bold tracking-wider">DISCLAIMER: </span> 
+            NexusPlay is a platform that aggregates content for demonstration purposes. All movies, shows, and related metadata are provided by third-party APIs and external websites. We do not host, upload, or own any video content displayed on this platform.
+          </p>
+        </div>
       </div>
 
     </div>
