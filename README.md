@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎬 NexusPlay
 
-## Getting Started
+<div align="center">
+  <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=1200&auto=format&fit=crop" alt="NexusPlay Banner" width="100%" style="border-radius: 15px;">
+  <br>
+  <p><strong>Premium Social Streaming Platform dengan Tema Cyber-Modern</strong></p>
+</div>
 
-First, run the development server:
+---
 
-```bash
+## 🚀 Tentang Proyek
+
+**NexusPlay** bukan sekadar platform *streaming* biasa. Ini adalah ekosistem hiburan interaktif yang menggabungkan pengalaman menonton film berkualitas tinggi dengan fitur sosial dan gamifikasi. 
+
+Dibangun dengan arsitektur web modern, NexusPlay mengusung desain UI/UX bertema **Cyber-Modern** (Dark Space Blue & Neon Cyan) yang bersih dari gangguan (tanpa *scrollbar* yang merusak estetika), serta dilengkapi dengan animasi yang *smooth* untuk pengalaman navigasi kelas atas.
+
+## ✨ Fitur Unggulan
+
+* 🎥 **Watch Parties:** Nonton bareng teman dan sinkronisasi tontonan secara *real-time*.
+* 🎮 **Gamifikasi Terintegrasi:** Sistem *Experience Points* (XP) dan *Leveling* (Cinephile Elite) berdasarkan durasi dan aktivitas menonton.
+* 👥 **Ekosistem Sosial:** Fitur tambah teman, obrolan langsung (*Direct Message*), dan kemampuan melihat aktivitas tontonan teman.
+* 💅 **Cyber-Modern UI:** Tampilan responsif (Mobile, Tablet, Desktop) bergaya *glassmorphism* elegan dengan *font* eksklusif Outfit.
+* ⚡ **Performa Kelas Enterprise:** Animasi *seamless* dan render sisi peladen (SSR) yang sangat cepat.
+
+## 🛠️ Tech Stack
+
+Proyek ini dibangun menggunakan teknologi *frontend* dan *backend* modern terbaik di kelasnya:
+
+* **Framework:** [Next.js 14](https://nextjs.org/) (App Router)
+* **Styling:** [Tailwind CSS v3](https://tailwindcss.com/)
+* **Animasi:** [Framer Motion](https://www.framer.com/motion/)
+* **Ikonografi:** [Lucide React](https://lucide.dev/)
+* **Database & Auth (BaaS):** [Supabase](https://supabase.com/) (PostgreSQL)
+
+## 📂 Struktur Direktori Utama
+
+```text
+nexusplay/
+├── app/               # Rute halaman (SSR) & Konfigurasi CSS Global
+├── components/        # Komponen modular yang dapat digunakan ulang
+│   ├── layout/        # Sidebar, Topbar, dan kerangka UI
+│   └── movie/         # Komponen khusus film (Hero, Carousel)
+├── lib/               # Data statis (Mock Data) & Konfigurasi utilitas
+└── public/            # Aset statis (Gambar, Ikon)
+
+
+💻 Panduan Instalasi Lokal
+Ingin menjalankan NexusPlay di mesin lokal Anda? Ikuti langkah-langkah mudah berikut:
+
+1. Clone repositori:
+git clone [https://github.com/username-anda/nexusplay.git](https://github.com/username-anda/nexusplay.git)
+cd nexusplay
+
+2. Instal dependensi
+npm install
+
+3. Jalankan server pengembangan
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Buka di Browser
+Buka http://localhost:3000 di peramban Anda untuk melihat hasilnya.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+👤 Developer
+Febsa Adi Riansyah
 
-## Learn More
+Data Analyst & Software Developer
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Berdedikasi untuk menciptakan solusi teknologi yang menggabungkan analitik data kompleks dengan antarmuka yang ramah pengguna.
